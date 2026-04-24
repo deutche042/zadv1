@@ -1,4 +1,4 @@
-# AGENTS.md
+sk-fnS79EsUruvTXwRdCpvTq7zri1Z9nDTGp9qa7vZcLfrg9kWZ
 
 ## Commands
 - `npm run dev` - Dev server on port 3000, logs to dev.log
